@@ -1,0 +1,19 @@
+---
+layout: default
+title: RaSec
+---
+
+<p>Welcome to my security research notebook. I write about vulnerability research, reverse engineering, exploit development, and whatever else breaks in interesting ways.</p>
+
+<p>New writeups land on the <a href="/blog/">blog</a>.</p>
+
+<h2>Recent posts</h2>
+
+<ul class="post-list">
+  {% for post in site.posts limit:5 %}
+  <li>
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a><br>
+    <span class="post-meta">{{ post.date | date: "%b %-d, %Y" }}</span>
+  </li>
+  {% endfor %}
+</ul>

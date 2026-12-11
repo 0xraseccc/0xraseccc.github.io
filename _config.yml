@@ -1,0 +1,17 @@
+title: RaSec
+description: Security research notes
+url: "https://0xraseccc.github.io"
+
+github_username: 0xraseccc
+telegram: rasec
+
+markdown: kramdown
+permalink: /blog/:year/:month/:day/:title/
+
+plugins:
+  - jekyll-feed
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md

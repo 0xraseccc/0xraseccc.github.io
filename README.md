@@ -1,4 +1,4 @@
-# RaSec — 0xrasec.github.io
+# RaSec — 0xraseccc.github.io
 
 Minimalist black-and-white security research blog (plain Jekyll, no theme dependency).
 
